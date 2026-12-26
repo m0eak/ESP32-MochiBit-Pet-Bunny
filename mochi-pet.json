@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "bunny",
+  "name": "BUNNY",
+  "author": "m0eak",
+  "version": "1.0.0",
+  "description": "Strawberry-cream marshmallow bunny with 12 native frames (Baby / Child mint bow / Adult strawberry headband)",
+  "license": "MIT",
+  "tags": ["bunny", "rabbit", "strawberry", "cute", "12-frame"],
+  "frames": 12,
+  "tspr": "bunny.tspr",
+  "preview": "preview.png"
+}
